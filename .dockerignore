@@ -1,0 +1,5 @@
+meuclima
+Dockerfile
+.dockerignore
+.env
+.git
